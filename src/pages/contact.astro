@@ -1,0 +1,94 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Contact - L'Alchimie du Paon - Réserver un massage à Autun">
+    <div class="max-w-3xl">
+        <h1 class="mb-4">Me contacter</h1>
+        <p class="text-2xl mb-12 text-camomille italic">Un échange humain avant tout — pour prendre rendez-vous ou poser vos questions.</p>
+        
+        <div class="space-y-6 text-lg leading-relaxed mb-12">
+            <p>
+                Je vous accueille cet hiver à Autun (Bourgogne) pour des séances de massothérapie à prix doux, dans une ambiance calme et bienveillante.
+            </p>
+            
+            <p>
+                Les massages sont disponibles sur rendez-vous uniquement, durant la saison hivernale (novembre à mars).<br />
+                Chaque séance commence par un court échange pour comprendre vos besoins, vos tensions et vos attentes, afin d'adapter le soin à votre corps et à votre énergie du moment.
+            </p>
+        </div>
+        
+        <div class="bg-paon/10 border-l-4 border-paon p-8 mb-12 rounded">
+            <h2 class="text-2xl mb-6 text-paon">🌸 Coordonnées</h2>
+            <div class="space-y-3 text-lg">
+                <p>
+                    <strong>📍 Lieu :</strong> Autun, Bourgogne
+                </p>
+                <p>
+                    <strong>📞 Téléphone :</strong> <a href="tel:+33782561739" class="text-paon hover:underline">07 82 56 17 39</a>
+                </p>
+                <p>
+                    <strong>💌 Email :</strong> <a href="mailto:lalchimiedupaon@gmail.com" class="text-paon hover:underline">lalchimiedupaon@gmail.com</a>
+                </p>
+            </div>
+        </div>
+        
+        <div class="mb-12">
+            <h2 class="text-2xl mb-6 text-cuivre">Envoyer un message</h2>
+            
+            <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="space-y-6">
+                <p class="hidden">
+                    <label>
+                        Don't fill this out if you're human: 
+                        <input name="bot-field" />
+                    </label>
+                </p>
+                
+                <div>
+                    <label for="name" class="block mb-2 text-lg">Nom</label>
+                    <input 
+                        type="text" 
+                        id="name" 
+                        name="name" 
+                        required 
+                        class="w-full px-4 py-3 bg-camomille/10 border border-camomille/30 rounded text-camomille placeholder-camomille/50 focus:outline-none focus:border-paon focus:ring-2 focus:ring-paon/20"
+                        placeholder="Votre nom"
+                    />
+                </div>
+                
+                <div>
+                    <label for="email" class="block mb-2 text-lg">Email</label>
+                    <input 
+                        type="email" 
+                        id="email" 
+                        name="email" 
+                        required 
+                        class="w-full px-4 py-3 bg-camomille/10 border border-camomille/30 rounded text-camomille placeholder-camomille/50 focus:outline-none focus:border-paon focus:ring-2 focus:ring-paon/20"
+                        placeholder="votre.email@exemple.com"
+                    />
+                </div>
+                
+                <div>
+                    <label for="message" class="block mb-2 text-lg">Message</label>
+                    <textarea 
+                        id="message" 
+                        name="message" 
+                        required 
+                        rows="6"
+                        class="w-full px-4 py-3 bg-camomille/10 border border-camomille/30 rounded text-camomille placeholder-camomille/50 focus:outline-none focus:border-paon focus:ring-2 focus:ring-paon/20 resize-vertical"
+                        placeholder="Parlez-moi de vos besoins, tensions, ou questions..."
+                    ></textarea>
+                </div>
+                
+                <div>
+                    <button 
+                        type="submit" 
+                        class="btn btn-lg w-full sm:w-auto"
+                    >
+                        Envoyer ma demande
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</Layout>

@@ -1,19 +1,45 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import Markdown from '../components/Markdown.astro';
-
-const explainer = `
-An Astro website can go way beyond static pages - on the right platform.
-
-Netlify supports not only [Streaming SSR](https://docs.astro.build/en/guides/server-side-rendering/#html-streaming) and fast [Edge Middleware](https://docs.astro.build/en/guides/middleware/), but also [on-demand revalidation](https://www.netlify.com/blog/cache-tags-and-purge-api-on-netlify/) and [stale-while-revalidate](https://www.netlify.com/blog/swr-and-fine-grained-cache-control/). 
-Any page or data can be rebuilt only when needed, without site visitors ever getting a performance hit.
-`;
 ---
 
-<Layout title="Welcome to Astro.">
-    <h1 class="mb-10">Netlify Platform Starter for Astro</h1>
-    <Markdown content={explainer} class="mb-10 text-lg" />
-    <p>
-        <a href="https://docs.netlify.com/frameworks/astro/" class="btn btn-lg sm:min-w-64">Read the Docs</a>
-    </p>
+<Layout title="Les Massages d'Hiver - L'Alchimie du Paon - Bien-être à Autun">
+    <div class="max-w-3xl">
+        <h1 class="mb-4">Les Massages d'Hiver – Bien-être pour tous à Autun ❄️</h1>
+        <p class="text-2xl mb-12 text-camomille italic">Une parenthèse de douceur à prix tout doux, pour traverser l'hiver en équilibre.</p>
+        
+        <div class="space-y-6 text-lg leading-relaxed mb-12">
+            <p>
+                Cet hiver, L'Alchimie du Paon vous propose une campagne bien-être inédite à petit prix, pour que chacun puisse s'offrir un moment de détente et de reconnexion à soi.
+            </p>
+            
+            <p>
+                Je m'appelle Noé Koenig, massothérapeute à Autun.<br />
+                Fort de mon expérience en spas hôteliers et thermaux, j'ai choisi de mettre mon savoir-faire au service d'une pratique plus accessible et humaine, centrée sur la prévention des tensions et des troubles musculosquelettiques (TMS).
+            </p>
+            
+            <p>
+                Je vous accueille dans un espace chaleureux et intime, pour des soins sur mesure, adaptés à vos besoins physiques et émotionnels.<br />
+                Les massages d'hiver sont proposés uniquement de novembre à mars, sur 1 à 2 demi-journées par semaine, à Autun, à partir de 30 € / heure.
+            </p>
+        </div>
+        
+        <div class="bg-paon/10 border-l-4 border-paon p-8 mb-12 rounded">
+            <h2 class="text-2xl mb-4 text-paon">Pourquoi choisir L'Alchimie du Paon ?</h2>
+            <ul class="space-y-3 text-lg">
+                <li>🌿 Des massages de qualité spa à prix doux</li>
+                <li>🌿 Une approche professionnelle et bienveillante</li>
+                <li>🌿 Des huiles bio et locales, solarisées à la main</li>
+                <li>🌿 Une pratique axée sur la prévention et la détente profonde</li>
+            </ul>
+        </div>
+        
+        <div class="text-center mb-8">
+            <p class="text-lg mb-6">👉 Découvrez mes différentes approches de massage et réservez votre séance hivernale dès aujourd'hui.</p>
+            <a href="/massages" class="btn btn-lg">Voir les massages</a>
+        </div>
+        
+        <p class="text-xl text-center italic text-camomille mt-12">
+            Cet hiver, reconnectez-vous à votre corps, relâchez les tensions et laissez votre énergie circuler librement.
+        </p>
+    </div>
 </Layout>

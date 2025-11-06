@@ -2,9 +2,13 @@
 
 @theme {
     --font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
-    --color-primary: #f67280;
-    --color-primary-content: #101828;
-    --color-complementary: #355c7d;
+    --color-paon: #007F98;
+    --color-sienne: #7C4313;
+    --color-cuivre: #C6702F;
+    --color-camomille: #FFFCF2;
+    --color-primary: #C6702F;
+    --color-primary-content: #FFFCF2;
+    --color-complementary: #7C4313;
     --background-image-noise: linear-gradient(
             to bottom,
             color-mix(in oklab, var(--color-gray-950) 0%, transparent),
